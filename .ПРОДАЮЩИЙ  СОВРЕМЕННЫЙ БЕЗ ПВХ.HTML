@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сияние пространства | Алюминиевое остекление по всей России</title>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+:root {
+--primary: #0056b3;
+--primary-dark: #003d82;
+--primary-light: #007bff;
+--yellow: #FFC107;
+--yellow-light: #FFD54F;
+--accent: #ff9900;
+--light: #f8f9fa;
+--dark: #333;
+--success: #28a745;
+--text: #555;
+}
+html {
+scroll-behavior: smooth;
+}
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+color: var(--text);
+}
+h1, h2, h3 {
+color: var(--primary);
+margin-bottom: 1rem;
+}
+a {
+text-decoration: none;
+color: inherit;
+transition: 0.3s;
+}
+img {
+max-width: 100%;
+height: auto;
+}
+.container {
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 20px;
+}
+.btn {
+display: inline-block;
+padding: 12px 30px;
+background: var(--primary);
+color: #fff;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 16px;
+font-weight: 600;
+transition: all 0.3s;
+}
+.btn:hover {
+background: var(--primary-dark);
+transform: translateY(-2px);
+box-shadow: 0 5px 15px rgba(0,86,179,0.3);
+}
+.btn-yellow {
+background: var(--yellow);
+color: var(--dark);
+}
+.btn-yellow:hover {
+background: var(--yellow-light);
+box-shadow: 0 5px 15px rgba(255,193,7,0.4);
+}
+.btn-outline {
+background: transparent;
+border: 2px solid #fff;
+}
+.btn-outline:hover {
+background: #fff;
+color: var(--primary);
+}
+.btn-large {
+padding: 15px 40px;
+font-size: 18px;
+}
+.section {
+padding: 100px 0;
+}
+.section-title {
+text-align: center;
+font-size: 2.5rem;
+margin-bottom: 20px;
+color: var(--primary);
+}
+.section-subtitle {
+text-align: center;
+font-size: 1.1rem;
+color: var(--text);
+max-width: 700px;
+margin: 0 auto 50px;
+}
+/* HEADER */
+header {
+position: fixed;
+top: 0;
+left: 0;
+right: 0;
+background: #fff;
+box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+z-index: 1000;
+padding: 15px 0;
+}
+.header-content {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.logo {
+display: flex;
+align-items: center;
+gap: 15px;
+}
+.logo img {
+height: 70px;
+}
+.logo-text {
+display: flex;
+flex-direction: column;
+}
+.logo-title {
+font-size: 32px;
+font-weight: bold;
+background: linear-gradient(135deg, var(--primary) 0%, var(--yellow) 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+text-transform: uppercase;
+letter-spacing: 2px;
+line-height: 1.2;
+}
+.logo-subtitle {
+font-size: 12px;
+color: var(--yellow);
+text-transform: uppercase;
+font-weight: 600;
+letter-spacing: 1px;
+}
+nav ul {
+display: flex;
+gap: 35px;
+list-style: none;
+}
+nav a {
+font-weight: 700;
+color: var(--primary);
+font-size: 18px;
+position: relative;
+padding: 8px 0;
+}
+nav a:hover {
+color: var(--primary-light);
+transform: scale(1.05);
+}
+nav a::after {
+content: '';
+position: absolute;
+bottom: -5px;
+left: 0;
+width: 0;
+height: 3px;
+background: var(--primary);
+transition: width 0.3s;
+border-radius: 2px;
+}
+nav a:hover::after {
+width: 100%;
+}
+.header-contacts {
+text-align: right;
+}
+.phone {
+display: block;
+font-size: 18px;
+font-weight: bold;
+color: var(--primary);
+margin-bottom: 5px;
+}
+.header-btn {
+padding: 8px 20px;
+font-size: 14px;
+}
+/* HERO SECTION */
+.hero {
+margin-top: 100px;
+min-height: 90vh;
+background: linear-gradient(135deg, rgba(0,86,179,0.9) 0%, rgba(0,61,130,0.85) 50%, rgba(255,193,7,0.2) 100%),
+url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920') center/cover;
+display: flex;
+align-items: center;
+text-align: center;
+color: #fff;
+position: relative;
+}
+.hero::before {
+content: '';
+position: absolute;
+top: -50%;
+right: -20%;
+width: 800px;
+height: 800px;
+background: radial-gradient(circle, rgba(255,193,7,0.3) 0%, transparent 70%);
+animation: pulse 4s ease-in-out infinite;
+}
+@keyframes pulse {
+0%, 100% { transform: scale(1); opacity: 0.5; }
+50% { transform: scale(1.1); opacity: 0.8; }
+}
+.hero-content {
+max-width: 900px;
+margin: 0 auto;
+padding: 40px;
+position: relative;
+z-index: 1;
+}
+.hero-logo {
+max-width: 400px;
+margin: 0 auto 30px;
+filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));
+}
+.hero h1 {
+font-size: 3.2rem;
+margin-bottom: 20px;
+color: #fff;
+text-transform: uppercase;
+letter-spacing: 2px;
+text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+.hero p {
+font-size: 1.3rem;
+margin-bottom: 40px;
+opacity: 0.95;
+}
+.hero-buttons {
+display: flex;
+gap: 20px;
+justify-content: center;
+flex-wrap: wrap;
+}
+/* STATS SECTION */
+.stats {
+background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+color: #fff;
+padding: 80px 0;
+position: relative;
+overflow: hidden;
+}
+.stats::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23FFC107' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.stats-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 30px;
+position: relative;
+z-index: 1;
+}
+.stat-item {
+text-align: center;
+padding: 30px;
+background: rgba(255,255,255,0.1);
+border-radius: 15px;
+backdrop-filter: blur(10px);
+border: 2px solid rgba(255,193,7,0.3);
+transition: 0.3s;
+}
+.stat-item:hover {
+transform: translateY(-10px);
+background: rgba(255,255,255,0.15);
+border-color: var(--yellow);
+box-shadow: 0 10px 30px rgba(255,193,7,0.2);
+}
+.stat-number {
+font-size: 3.5rem;
+font-weight: bold;
+color: var(--yellow);
+display: block;
+margin-bottom: 10px;
+text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+.stat-label {
+font-size: 1.1rem;
+display: block;
+margin-bottom: 5px;
+font-weight: 600;
+}
+.stat-desc {
+font-size: 0.9rem;
+opacity: 0.9;
+}
+/* GALLERY SECTION */
+.gallery {
+background: #fff;
+}
+.gallery-filters {
+display: flex;
+justify-content: center;
+gap: 15px;
+margin-bottom: 40px;
+flex-wrap: wrap;
+}
+.filter-btn {
+padding: 10px 25px;
+border: 2px solid var(--primary);
+background: transparent;
+color: var(--primary);
+border-radius: 25px;
+cursor: pointer;
+font-weight: 600;
+transition: 0.3s;
+}
+.filter-btn:hover,
+.filter-btn.active {
+background: var(--yellow);
+border-color: var(--yellow);
+color: var(--dark);
+}
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+gap: 25px;
+}
+.gallery-item {
+position: relative;
+border-radius: 15px;
+overflow: hidden;
+box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+cursor: pointer;
+aspect-ratio: 4/3;
+background: var(--light);
+border: 3px solid transparent;
+transition: 0.3s;
+}
+.gallery-item:hover {
+border-color: var(--yellow);
+box-shadow: 0 10px 30px rgba(255,193,7,0.3);
+}
+.gallery-item img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: transform 0.5s;
+}
+.gallery-item:hover img {
+transform: scale(1.1);
+}
+.gallery-overlay {
+position: absolute;
+bottom: 0;
+left: 0;
+right: 0;
+background: linear-gradient(to top, rgba(0,86,179,0.95), transparent);
+padding: 30px 20px 20px;
+color: #fff;
+transform: translateY(100%);
+transition: transform 0.3s;
+}
+.gallery-item:hover .gallery-overlay {
+transform: translateY(0);
+}
+.gallery-category {
+font-size: 12px;
+text-transform: uppercase;
+letter-spacing: 1px;
+opacity: 0.9;
+margin-bottom: 5px;
+color: var(--yellow);
+font-weight: 600;
+}
+.gallery-title {
+font-size: 1.3rem;
+font-weight: bold;
+margin-bottom: 5px;
+}
+.gallery-location {
+font-size: 0.9rem;
+opacity: 0.9;
+}
+.gallery-area {
+position: absolute;
+top: 15px;
+right: 15px;
+background: var(--yellow);
+color: var(--dark);
+padding: 8px 15px;
+border-radius: 20px;
+font-weight: bold;
+font-size: 14px;
+box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+/* SERVICES SECTION */
+.services {
+background: var(--light);
+position: relative;
+}
+.services::after {
+content: '';
+position: absolute;
+top: 50px;
+right: 50px;
+width: 100px;
+height: 100px;
+background: radial-gradient(circle, rgba(255,193,7,0.1) 0%, transparent 70%);
+}
+.services-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 30px;
+}
+.service-card {
+background: #fff;
+padding: 40px 30px;
+border-radius: 10px;
+text-align: center;
+transition: 0.3s;
+border-bottom: 4px solid transparent;
+position: relative;
+overflow: hidden;
+}
+.service-card::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+height: 4px;
+background: linear-gradient(90deg, var(--primary), var(--yellow));
+transform: scaleX(0);
+transition: transform 0.3s;
+}
+.service-card:hover::before {
+transform: scaleX(1);
+}
+.service-card:hover {
+transform: translateY(-10px);
+border-bottom-color: var(--yellow);
+box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+.service-icon {
+font-size: 50px;
+margin-bottom: 20px;
+display: block;
+}
+.service-card h3 {
+color: var(--primary);
+margin-bottom: 15px;
+}
+/* PRODUCTION SECTION */
+.production {
+background: #fff;
+}
+.production-content {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 60px;
+align-items: center;
+}
+.production-text h2 {
+font-size: 2.5rem;
+margin-bottom: 30px;
+color: var(--primary);
+}
+.production-text h2 span {
+color: var(--yellow);
+}
+.production-text > p {
+font-size: 1.1rem;
+margin-bottom: 30px;
+line-height: 1.8;
+}
+.prod-features {
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+.prod-feature {
+display: flex;
+align-items: flex-start;
+gap: 15px;
+padding: 20px;
+background: var(--light);
+border-radius: 10px;
+border-left: 4px solid var(--yellow);
+transition: 0.3s;
+}
+.prod-feature:hover {
+background: #fff;
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+transform: translateX(5px);
+}
+.prod-icon {
+font-size: 30px;
+flex-shrink: 0;
+}
+.prod-feature h3 {
+color: var(--primary);
+margin-bottom: 5px;
+font-size: 1.2rem;
+}
+.prod-feature p {
+margin: 0;
+font-size: 0.95rem;
+}
+.production-img {
+height: 500px;
+background: linear-gradient(135deg, rgba(255,193,7,0.2), rgba(0,86,179,0.2)),
+url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee15b?w=1000') center/cover;
+border-radius: 15px;
+box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+border: 5px solid var(--yellow);
+}
+/* CERTIFICATES SECTION */
+.certificates {
+background: linear-gradient(135deg, #fff9e6 0%, #fff 100%);
+}
+.cert-gost-badge {
+display: inline-flex;
+align-items: center;
+gap: 10px;
+background: linear-gradient(135deg, var(--success) 0%, #20c997 100%);
+color: #fff;
+padding: 15px 30px;
+border-radius: 30px;
+font-weight: bold;
+margin-top: 20px;
+box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+font-size: 1.1rem;
+}
+.cert-gost-badge::before {
+content: "✓";
+font-size: 24px;
+font-weight: bold;
+}
+.cert-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+gap: 30px;
+margin-top: 50px;
+}
+.cert-card {
+background: #fff;
+border-radius: 15px;
+padding: 30px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+transition: 0.3s;
+border-top: 4px solid var(--yellow);
+position: relative;
+}
+.cert-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+.cert-category {
+position: absolute;
+top: 15px;
+right: -35px;
+background: var(--yellow);
+color: var(--dark);
+padding: 5px 40px;
+font-size: 12px;
+font-weight: bold;
+transform: rotate(45deg);
+}
+.cert-icon {
+font-size: 50px;
+margin-bottom: 20px;
+display: block;
+}
+.cert-title {
+color: var(--primary);
+font-size: 1.4rem;
+margin-bottom: 10px;
+}
+.cert-number {
+color: var(--yellow);
+font-size: 0.9rem;
+margin-bottom: 15px;
+font-family: monospace;
+background: var(--light);
+padding: 5px 10px;
+border-radius: 5px;
+display: inline-block;
+font-weight: 600;
+}
+.cert-download {
+margin-top: 20px;
+}
+.btn-download {
+width: 100%;
+padding: 12px;
+background: linear-gradient(135deg, var(--primary) 0%, var(--yellow) 100%);
+color: #fff;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+font-weight: 600;
+transition: 0.3s;
+}
+.btn-download:hover {
+transform: translateY(-2px);
+box-shadow: 0 5px 15px rgba(0,86,179,0.3);
+}
+/* CONTACT SECTION */
+.contact {
+background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+color: #fff;
+position: relative;
+overflow: hidden;
+}
+.contact::before {
+content: '';
+position: absolute;
+bottom: -100px;
+left: -100px;
+width: 400px;
+height: 400px;
+background: radial-gradient(circle, rgba(255,193,7,0.2) 0%, transparent 70%);
+}
+.contact .section-title {
+color: #fff;
+}
+.contact .section-subtitle {
+color: rgba(255,255,255,0.9);
+}
+.form-box {
+max-width: 700px;
+margin: 0 auto;
+background: rgba(255,255,255,0.1);
+padding: 40px;
+border-radius: 15px;
+backdrop-filter: blur(10px);
+border: 2px solid rgba(255,193,7,0.3);
+}
+.form-row {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 20px;
+margin-bottom: 20px;
+}
+input, textarea, select {
+width: 100%;
+padding: 15px;
+border: none;
+border-radius: 5px;
+font-size: 16px;
+font-family: inherit;
+background: rgba(255,255,255,0.95);
+}
+input:focus, textarea:focus, select:focus {
+outline: 3px solid var(--yellow);
+outline-offset: 2px;
+}
+textarea {
+resize: vertical;
+min-height: 120px;
+margin-bottom: 20px;
+}
+.btn-submit {
+width: 100%;
+padding: 18px;
+background: linear-gradient(135deg, var(--yellow) 0%, var(--accent) 100%);
+color: var(--dark);
+border: none;
+border-radius: 5px;
+font-size: 18px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+.btn-submit:hover {
+transform: translateY(-2px);
+box-shadow: 0 10px 30px rgba(255,193,7,0.4);
+}
+/* FOOTER */
+footer {
+background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+color: #aaa;
+padding: 60px 0 30px;
+border-top: 5px solid var(--yellow);
+}
+.footer-content {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 40px;
+margin-bottom: 40px;
+}
+.footer-section h3 {
+color: var(--yellow);
+margin-bottom: 20px;
+font-size: 1.3rem;
+}
+.footer-section p,
+.footer-section a {
+color: #aaa;
+display: block;
+margin-bottom: 10px;
+}
+.footer-section a:hover {
+color: var(--yellow);
+}
+.footer-bottom {
+text-align: center;
+padding-top: 30px;
+border-top: 1px solid #333;
+color: var(--yellow);
+}
+/* LIGHTBOX */
+.lightbox {
+display: none;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.95);
+z-index: 2000;
+justify-content: center;
+align-items: center;
+}
+.lightbox.active {
+display: flex;
+}
+.lightbox-content {
+position: relative;
+max-width: 90%;
+max-height: 90%;
+}
+.lightbox-img {
+max-width: 100%;
+max-height: 85vh;
+object-fit: contain;
+border-radius: 10px;
+border: 5px solid var(--yellow);
+}
+.lightbox-close {
+position: absolute;
+top: -50px;
+right: 0;
+color: var(--yellow);
+font-size: 40px;
+cursor: pointer;
+width: 50px;
+height: 50px;
+display: flex;
+align-items: center;
+justify-content: center;
+transition: 0.3s;
+}
+.lightbox-close:hover {
+color: #fff;
+transform: rotate(90deg);
+}
+.lightbox-nav {
+position: absolute;
+top: 50%;
+transform: translateY(-50%);
+color: var(--yellow);
+font-size: 50px;
+cursor: pointer;
+padding: 20px;
+user-select: none;
+transition: 0.3s;
+}
+.lightbox-nav:hover {
+color: #fff;
+}
+.lightbox-prev { left: -100px; }
+.lightbox-next { right: -100px; }
+.lightbox-info {
+color: #fff;
+padding: 20px;
+text-align: center;
+}
+.lightbox-info h3 {
+color: var(--yellow);
+margin-bottom: 10px;
+}
+/* RESPONSIVE */
+@media (max-width: 768px) {
+.header-content {
+flex-direction: column;
+gap: 15px;
+}
+.logo-title {
+font-size: 24px;
+}
+nav { display: none; }
+.hero {
+margin-top: 140px;
+}
+.hero h1 {
+font-size: 2rem;
+}
+.hero p {
+font-size: 1rem;
+}
+.production-content {
+grid-template-columns: 1fr;
+}
+.production-img {
+height: 300px;
+}
+.form-row {
+grid-template-columns: 1fr;
+}
+.gallery-grid {
+grid-template-columns: 1fr;
+}
+.lightbox-nav {
+display: none;
+}
+.stat-number {
+font-size: 2.5rem;
+}
+}
+</style>
+</head>
+<body>
+<!-- HEADER -->
+<header>
+<div class="container header-content">
+<div class="logo">
+<img src="logo.png" alt="Сияние пространства">
+<div class="logo-text">
+<span class="logo-title">СИЯНИЕ ПРОСТРАНСТВА</span>
+<span class="logo-subtitle">Aluminum Profile Systems</span>
+</div>
+</div>
+<nav>
+<ul>
+<li><a href="#stats">О НАС</a></li>
+<li><a href="#gallery">НАШИ РАБОТЫ</a></li>
+<li><a href="#services">УСЛУГИ</a></li>
+<li><a href="#testimonials">ОТЗЫВЫ</a></li>
+<li><a href="#contact">КОНТАКТЫ</a></li>
+</ul>
+</nav>
+<div class="header-contacts">
+<a href="tel:+79638969777" class="phone">+7 (963) 896-97-77</a>
+<button class="btn header-btn btn-yellow" onclick="document.getElementById('contact').scrollIntoView()">Заказать звонок</button>
+</div>
+</div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+<div class="container hero-content">
+<img src="logo.png" alt="Сияние пространства" class="hero-logo">
+<h1>Фасадное архитектурное остекление по всей России</h1>
+<p>Собственное производство 30 000 м²/месяц • 100+ профессиональных монтажников • Только алюминиевые конструкции</p>
+<div class="hero-buttons">
+<button class="btn btn-large btn-yellow" onclick="document.getElementById('contact').scrollIntoView()">Бесплатный замер</button>
+<button class="btn btn-large btn-outline" onclick="document.getElementById('gallery').scrollIntoView()">Наши работы</button>
+</div>
+</div>
+</section>
+
+<!-- STATS SECTION -->
+<section id="stats" class="stats">
+<div class="container stats-grid">
+<div class="stat-item">
+<span class="stat-number">30 000+</span>
+<span class="stat-label">м² в месяц</span>
+<span class="stat-desc">Производственные мощности</span>
+</div>
+<div class="stat-item">
+<span class="stat-number">100+</span>
+<span class="stat-label">монтажников</span>
+<span class="stat-desc">Обученный персонал</span>
+</div>
+<div class="stat-item">
+<span class="stat-number">560+</span>
+<span class="stat-label">проектов</span>
+<span class="stat-desc">Реализовано по РФ</span>
+</div>
+<div class="stat-item">
+<span class="stat-number">100%</span>
+<span class="stat-label">АЛЮМИНИЙ</span>
+<span class="stat-desc">Только профильные системы</span>
+</div>
+</div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section id="gallery" class="section gallery">
+<div class="container">
+<h2 class="section-title">Наши выполненные работы</h2>
+<p class="section-subtitle">БОЛЕЕ 560 РЕАЛИЗОВАННЫХ ПРОЕКТОВ</p>
+<div class="gallery-filters">
+<button class="filter-btn active" data-filter="all">Все работы</button>
+<button class="filter-btn" data-filter="facade">Фасады</button>
+<button class="filter-btn" data-filter="vitrage">Витражи</button>
+<button class="filter-btn" data-filter="entrance">Входные группы</button>
+</div>
+<div class="gallery-grid">
+<div class="gallery-item" data-category="facade" onclick="openLightbox(0)">
+<img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800" alt="Офисный центр">
+<div class="gallery-area">35 000 м²</div>
+<div class="gallery-overlay">
+<div class="gallery-category">Фасадное остекление</div>
+<div class="gallery-title">Офисный центр с медиафасадом</div>
+<div class="gallery-location">📍 Москва</div>
+</div>
+</div>
+<div class="gallery-item" data-category="facade" onclick="openLightbox(1)">
+<img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800" alt="Торговый комплекс">
+<div class="gallery-area">28 000 м²</div>
+<div class="gallery-overlay">
+<div class="gallery-category">Фасадное остекление</div>
+<div class="gallery-title">Торгово-офисный комплекс</div>
+<div class="gallery-location">📍 Санкт-Петербург</div>
+</div>
+</div>
+<div class="gallery-item" data-category="vitrage" onclick="openLightbox(2)">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800" alt="Витражный атриум">
+<div class="gallery-area">5 500 м²</div>
+<div class="gallery-overlay">
+<div class="gallery-category">Витражное остекление</div>
+<div class="gallery-title">Внутренний атриум</div>
+<div class="gallery-location">📍 Екатеринбург</div>
+</div>
+</div>
+<div class="gallery-item" data-category="entrance" onclick="openLightbox(3)">
+<img src="https://images.unsplash.com/photo-1554469384-e58fac16023a?w=800" alt="Входная группа">
+<div class="gallery-area">42 000 м²</div>
+<div class="gallery-overlay">
+<div class="gallery-category">Входная группа</div>
+<div class="gallery-title">Торгово-развлекательный комплекс</div>
+<div class="gallery-location">📍 Новосибирск</div>
+</div>
+</div>
+<div class="gallery-item" data-category="facade" onclick="openLightbox(4)">
+<img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?w=800" alt="Высотная башня">
+<div class="gallery-area">50 000 м²</div>
+<div class="gallery-overlay">
+<div class="gallery-category">Фасадное остекление</div>
+<div class="gallery-title">Высотная башня</div>
+<div class="gallery-location">📍 Казань</div>
+</div>
+</div>
+<div class="gallery-item" data-category="facade" onclick="openLightbox(5)">
+<img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800" alt="Бизнес центр">
+<div class="gallery-area">75 000 м²</div>
+<div class="gallery-overlay">
+<div class="gallery-category">Фасадное остекление</div>
+<div class="gallery-title">Бизнес-центр класса А</div>
+<div class="gallery-location">📍 Москва</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services" class="section services">
+<div class="container">
+<h2 class="section-title">Наши услуги</h2>
+<p class="section-subtitle">Комплексные решения для остекления зданий и сооружений любой сложности</p>
+<div class="services-grid">
+<div class="service-card">
+<span class="service-icon">🏢</span>
+<h3>Фасадное остекление</h3>
+<p>Стойочно-ригельные системы, структурное и спайдерное остекление зданий любой этажности</p>
+</div>
+<div class="service-card">
+<span class="service-icon">🎨</span>
+<h3>Витражи</h3>
+<p>Художественные витражи, зенитные фонари, стеклянные крыши и перегородки</p>
+</div>
+<div class="service-card">
+<span class="service-icon">🚪</span>
+<h3>Входные группы</h3>
+<p>Алюминиевые двери, тамбурные системы, автоматика для входа</p>
+</div>
+<div class="service-card">
+<span class="service-icon">🪟</span>
+<h3>Алюминиевые окна</h3>
+<p>Тёплые и холодные алюминиевые окна для частных домов и коммерческих помещений</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PRODUCTION SECTION -->
+<section class="section production">
+<div class="container production-content">
+<div class="production-text">
+<h2>Собственное производство <span>полного цикла</span></h2>
+<p>Мы располагаем современными производственными мощностями, позволяющими выполнять заказы любого масштаба в кратчайшие сроки.</p>
+<div class="prod-features">
+<div class="prod-feature">
+<span class="prod-icon">🏭</span>
+<div>
+<h3>Производственные мощности</h3>
+<p>Более 30 000 м² алюминиевых конструкций в месяц</p>
+</div>
+</div>
+<div class="prod-feature">
+<span class="prod-icon">👷</span>
+<div>
+<h3>Монтажное подразделение</h3>
+<p>Более 100 человек обученного персонала</p>
+</div>
+</div>
+<div class="prod-feature">
+<span class="prod-icon">🗺️</span>
+<div>
+<h3>Работаем по всей России</h3>
+<p>Выполняем проекты в любом регионе страны</p>
+</div>
+</div>
+<div class="prod-feature">
+<span class="prod-icon">⚙️</span>
+<div>
+<h3>Современное оборудование</h3>
+<p>Немецкие и итальянские производственные линии</p>
+</div>
+</div>
+</div>
+</div>
+<div class="production-img"></div>
+</div>
+</section>
+
+<!-- CERTIFICATES SECTION -->
+<section id="certificates" class="section certificates">
+<div class="container">
+<h2 class="section-title">Сертификаты и документация</h2>
+<p class="section-subtitle">Вся наша продукция сертифицирована и соответствует государственным стандартам качества</p>
+<div style="text-align: center;">
+<div class="cert-gost-badge">Вся продукция соответствует ГОСТ Р 53603-2020</div>
+</div>
+<div class="cert-grid">
+<div class="cert-card">
+<span class="cert-category">ГОСТ</span>
+<span class="cert-icon">📜</span>
+<h3 class="cert-title">Системы фасадные светопрозрачные</h3>
+<div class="cert-number">ГОСТ Р 53603-2020</div>
+<p>Сертификат соответствия на системы фасадного остекления</p>
+<button class="btn-download" onclick="alert('Скачивание...')">📥 Скачать PDF</button>
+</div>
+<div class="cert-card">
+<span class="cert-category">ГОСТ</span>
+<span class="cert-icon">🪟</span>
+<h3 class="cert-title">Окна и двери из алюминиевых сплавов</h3>
+<div class="cert-number">ГОСТ Р 53603-2020</div>
+<p>Сертификат на алюминиевые оконные и дверные блоки</p>
+<button class="btn-download" onclick="alert('Скачивание...')">📥 Скачать PDF</button>
+</div>
+<div class="cert-card">
+<span class="cert-category">ГОСТ</span>
+<span class="cert-icon">🔲</span>
+<h3 class="cert-title">Стеклопакеты</h3>
+<div class="cert-number">ГОСТ Р 53603-2020</div>
+<p>Сертификат соответствия на стеклопакеты</p>
+<button class="btn-download" onclick="alert('Скачивание...')">📥 Скачать PDF</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section id="testimonials" class="section" style="background: linear-gradient(135deg, #0066cc 0%, #004d99 100%); color: #fff;">
+<div class="container">
+<h2 class="section-title" style="color: #fff;">Отзывы наших клиентов</h2>
+<p class="section-subtitle" style="color: rgba(255,255,255,0.9);">Реальные отзывы от реальных заказчиков</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 35px;">
+<div style="background: rgba(255,255,255,0.12); backdrop-filter: blur(15px); padding: 40px; border-radius: 25px; border: 2px solid rgba(255,255,255,0.2);">
+<div style="color: #FFC107; font-size: 22px; margin-bottom: 20px;">★★★★★</div>
+<p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 25px; font-style: italic; opacity: 0.95;">«Заказывали остекление бизнес-центра в Москве. Сработали профессионально, в срок, качество на высоте. Рекомендую!»</p>
+<div style="display: flex; align-items: center; gap: 15px;">
+<div style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; border: 3px solid #00d4ff; background: #ddd;"></div>
+<div>
+<h4 style="font-size: 1.15rem; margin-bottom: 3px; color: #fff;">Алексей Петров</h4>
+<p style="font-size: 14px; opacity: 0.8; margin: 0;">Гендиректор ООО «СтройИнвест»</p>
+</div>
+</div>
+</div>
+<div style="background: rgba(255,255,255,0.12); backdrop-filter: blur(15px); padding: 40px; border-radius: 25px; border: 2px solid rgba(255,255,255,0.2);">
+<div style="color: #FFC107; font-size: 22px; margin-bottom: 20px;">★★★★★</div>
+<p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 25px; font-style: italic; opacity: 0.95;">«Остекляли торговый комплекс в Екатеринбурге. Всё сделали чётко по проекту, никаких нареканий. Будем сотрудничать дальше.»</p>
+<div style="display: flex; align-items: center; gap: 15px;">
+<div style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; border: 3px solid #00d4ff; background: #ddd;"></div>
+<div>
+<h4 style="font-size: 1.15rem; margin-bottom: 3px; color: #fff;">Марина Соколова</h4>
+<p style="font-size: 14px; opacity: 0.8; margin: 0;">Управляющий ТРЦ «Плаза»</p>
+</div>
+</div>
+</div>
+<div style="background: rgba(255,255,255,0.12); backdrop-filter: blur(15px); padding: 40px; border-radius: 25px; border: 2px solid rgba(255,255,255,0.2);">
+<div style="color: #FFC107; font-size: 22px; margin-bottom: 20px;">★★★★★</div>
+<p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 25px; font-style: italic; opacity: 0.95;">«Профессиональный подход от замера до сдачи объекта. Цена соответствует качеству. Спасибо за работу!»</p>
+<div style="display: flex; align-items: center; gap: 15px;">
+<div style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; border: 3px solid #00d4ff; background: #ddd;"></div>
+<div>
+<h4 style="font-size: 1.15rem; margin-bottom: 3px; color: #fff;">Дмитрий Волков</h4>
+<p style="font-size: 14px; opacity: 0.8; margin: 0;">Застройщик ЖК «Премиум»</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section contact">
+<div class="container">
+<h2 class="section-title">Получите бесплатный расчет стоимости</h2>
+<p class="section-subtitle">Заполните форму, и наш инженер свяжется с вами в течение 30 минут</p>
+<form class="form-box" onsubmit="event.preventDefault(); alert('Спасибо за заявку! Мы свяжемся с вами.');">
+<div class="form-row">
+<input type="text" placeholder="Ваше имя *" required>
+<input type="tel" placeholder="Телефон *" required>
+</div>
+<div class="form-row">
+<input type="email" placeholder="Email">
+<select>
+<option value="">Выберите услугу</option>
+<option value="facade">Фасадное остекление</option>
+<option value="vitrage">Витражи</option>
+<option value="entrance">Входные группы</option>
+<option value="windows">Алюминиевые окна</option>
+</select>
+</div>
+<textarea placeholder="Комментарий (площадь, тип здания, регион)"></textarea>
+<button type="submit" class="btn-submit">Отправить заявку</button>
+</form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+<div class="footer-content">
+<div class="footer-section">
+<h3>О компании</h3>
+<p>Сияние пространства — фасадное архитектурное остекление по всей России</p>
+</div>
+<div class="footer-section">
+<h3>Контакты</h3>
+<a href="tel:+79638969777">+7 (963) 896-97-77</a>
+<a href="tel:+79053080333">+7 (905) 308-03-33</a>
+<a href="mailto:spufa02@ya.ru">spufa02@ya.ru</a>
+<p>www.sp02.ru</p>
+</div>
+<div class="footer-section">
+<h3>Режим работы</h3>
+<p>Пн-Пт: 9:00 - 18:00</p>
+<p>Сб-Вс: по договоренности</p>
+</div>
+<div class="footer-section">
+<h3>География</h3>
+<p>Работаем по всей России</p>
+<p>от Калининграда до Владивостока</p>
+</div>
+</div>
+<div class="footer-bottom">
+<p>&copy; 2024 Сияние пространства. Все права защищены.</p>
+</div>
+</div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+<div class="lightbox-content">
+<span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+<span class="lightbox-nav lightbox-prev" onclick="changeImage(-1)">&#10094;</span>
+<span class="lightbox-nav lightbox-next" onclick="changeImage(1)">&#10095;</span>
+<img src="" alt="" class="lightbox-img" id="lightbox-img">
+<div class="lightbox-info" id="lightbox-info"></div>
+</div>
+</div>
+
+<script>
+const galleryData = [
+{ src: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200', title: 'Офисный центр с медиафасадом', location: 'Москва', area: '35 000 м²' },
+{ src: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1200', title: 'Торгово-офисный комплекс', location: 'Санкт-Петербург', area: '28 000 м²' },
+{ src: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200', title: 'Витражный атриум', location: 'Екатеринбург', area: '5 500 м²' },
+{ src: 'https://images.unsplash.com/photo-1554469384-e58fac16023a?w=1200', title: 'Торгово-развлекательный комплекс', location: 'Новосибирск', area: '42 000 м²' },
+{ src: 'https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?w=1200', title: 'Высотная башня', location: 'Казань', area: '50 000 м²' },
+{ src: 'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1200', title: 'Бизнес-центр класса А', location: 'Москва', area: '75 000 м²' }
+];
+let currentIndex = 0;
+
+document.querySelectorAll('.filter-btn').forEach(btn => {
+btn.addEventListener('click', function() {
+document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+this.classList.add('active');
+const filter = this.getAttribute('data-filter');
+document.querySelectorAll('.gallery-item').forEach(item => {
+if (filter === 'all' || item.getAttribute('data-category') === filter) {
+item.style.display = 'block';
+setTimeout(() => item.style.opacity = '1', 10);
+} else {
+item.style.opacity = '0';
+setTimeout(() => item.style.display = 'none', 300);
+}
+});
+});
+});
+
+function openLightbox(index) {
+currentIndex = index;
+const data = galleryData[index];
+document.getElementById('lightbox-img').src = data.src;
+document.getElementById('lightbox-info').innerHTML = `
+<h3>${data.title}</h3>
+<p>📍 ${data.location} | Площадь: ${data.area}</p>
+`;
+document.getElementById('lightbox').classList.add('active');
+document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+document.getElementById('lightbox').classList.remove('active');
+document.body.style.overflow = 'auto';
+}
+
+function changeImage(direction) {
+currentIndex += direction;
+if (currentIndex < 0) currentIndex = galleryData.length - 1;
+if (currentIndex >= galleryData.length) currentIndex = 0;
+const data = galleryData[currentIndex];
+document.getElementById('lightbox-img').src = data.src;
+document.getElementById('lightbox-info').innerHTML = `
+<h3>${data.title}</h3>
+<p>📍 ${data.location} | Площадь: ${data.area}</p>
+`;
+}
+
+document.getElementById('lightbox').addEventListener('click', function(e) {
+if (e.target === this) closeLightbox();
+});
+
+document.addEventListener('keydown', function(e) {
+if (document.getElementById('lightbox').classList.contains('active')) {
+if (e.key === 'Escape') closeLightbox();
+if (e.key === 'ArrowLeft') changeImage(-1);
+if (e.key === 'ArrowRight') changeImage(1);
+}
+});
+</script>
+</body>
+</html>
